@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0f14" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/fWdxXpJN/IMG-6047.jpg" />
+  <title>ИИ Хару</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wallpaper" aria-hidden="true"></div>
+
+  <div class="app">
+    <section class="stage">
+      <div id="char-box" class="char-placeholder">
+        <img id="haru-img" src="https://i.postimg.cc/fWdxXpJN/IMG-6047.jpg" alt="Haru" />
+      </div>
+    </section>
+
+    <header class="top">
+      <div class="avatar">Х</div>
+      <div>
+        <div class="name">Хару</div>
+        <div class="status" id="status">тишина · ждёт слово</div>
+      </div>
+      <button id="voice-toggle" class="chip" type="button" title="Озвучка">🔊</button>
+    </header>
+
+    <main id="chat">
+      <div class="msg bot">Ты пришёл поздно... или это просто время перестало иметь смысл. О чём поговорим?</div>
+    </main>
+
+    <div class="bar">
+      <button id="mic" type="button" title="Голос">🎙</button>
+      <input id="input" type="text" placeholder="Напиши или скажи Хару..." autocomplete="off" />
+      <button id="send" type="button">↑</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
